@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Custom base styles */
+@layer base {
+  body {
+    @apply font-body text-gray-800 bg-white;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold text-primary-700;
+  }
+  
+  a {
+    @apply text-accent-gold hover:text-primary-700 transition-colors duration-200;
+  }
+  
+  .btn {
+    @apply px-6 py-2 rounded-none font-medium tracking-wide transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-accent-gold;
+    
+    &-primary {
+      @apply bg-primary-700 text-white hover:bg-opacity-90 focus:ring-primary-700;
+    }
+    
+    &-outline {
+      @apply border-2 border-primary-700 text-primary-700 hover:bg-primary-700 hover:text-white;
+    }
+  }
+  
+  .container {
+    @apply px-4 sm:px-6 lg:px-8 mx-auto max-w-7xl;
+  }
+}
